@@ -4,7 +4,7 @@ import (
 	"flag"
 	"log"
 	"github.com/dicedb/dice/config"
-	"github.com/dicedb/dice/server"
+	"github.com/Dice_DB/Dice/server"
 )
 
 func setupFlags() {
