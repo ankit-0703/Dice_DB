@@ -3,8 +3,9 @@ package main
 import (
 	"flag"
 	"log"
-	"github.com/dicedb/dice/config"
-	"github.com/Dice_DB/Dice/server"
+
+	"github.com/dice_db/config"
+	"github.com/dice_db/server"
 )
 
 func setupFlags() {
